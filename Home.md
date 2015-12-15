@@ -41,7 +41,7 @@ Therefor, implementing a pattern matching system for the version control system 
 The goal is to enforce code review without making too many changes to the current workflow. Totolly Secure will also check if commits were properly signed, and attempt to verify the signatures.
 
 <a name="background" />
-## Git Background Information?
+## Git Background Information
 
 ### Git Cases
  
