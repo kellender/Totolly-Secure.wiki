@@ -2,7 +2,6 @@
 * [Getting Started]()
 * [How it Works](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
 * [How To Use](https://github.com/kellender/Totolly-Secure/wiki/How-To-Use)
-* [Configuration](https://github.com/kellender/Totolly-Secure/wiki/Configuration)
 * [Metadata](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
 * [Violations](https://github.com/kellender/Totolly-Secure/wiki/Violations)
 * [ACL](https://github.com/kellender/Totolly-Secure/wiki/ACL)
