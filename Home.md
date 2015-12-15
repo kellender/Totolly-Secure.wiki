@@ -4,7 +4,6 @@
 1. <a href="#purpose">What Is Totolly Secure For?</a>
 1. <a href="#problem">What Problem Does Totolly Secure Solve?</a>
 1. <a href="#background">What Design Principles Underlie Totolly Secure?</a>
-1. <a href="#how">How Does Totolly Secure Accomplish Its Goals?</a>
 
 <a name="what" />
 ## What Is Totolly Secure?
