@@ -34,7 +34,7 @@ Git is a [distributed revision control system](https://en.wikipedia.org/wiki/Dis
 
 For most projects there are a number of individuals or organizations that a developer may have inadvertently placed their trust in without fully considering the ramifications of such a decision. It is important to ensure that a commit by someone named "Foo Bar" with the correct e-mail address is actually a commit from that developer, much like it is important to assert that a tag signed with a developer's private key was actually tagged by that developer. 
 
-From the project author/maintainer's perspective it is easy to identify the developer in any reasonable manner. For example, if the developer works within the same internal network, perhaps they can trust that pushes from the internal IP are secure. If sending via e-mail, the developer can sign the patch using their GPG key. Unfortunately, these only extend this level of trust to the author/maintainer, not other users!
+From the project author/maintainer's perspective it is easy to identify the developer in any reasonable manner. For example, if the developer works within the same internal network, perhaps they can trust that pushes from the internal IP are secure. If sending via e-mail, the developer can sign the patch using their GPG key. Unfortunately, these only extend this level of trust to the author/maintainer, not other users.
 
 Therefor, implementing a pattern matching system for the version control system git is crucial for the developers to find any alterations in source code. Theses alterations made by other contributors can have a malicious effect on the program in the form of man-in-the-middle-attacks and many others. Proper code review and signing is the only way to prevent these attacks. 
 
