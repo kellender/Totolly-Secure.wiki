@@ -1,0 +1,1 @@
+Learn more about [How To Use](https://github.com/kellender/Totolly-Secure#to-run-ctrlpy).
