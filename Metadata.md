@@ -1,8 +1,6 @@
 A "metadata.json" file should have been created outlining the information about the git tree.  
 A "violations.json" file should have been created listing all the commit hashes as keys and an associate string value as errors or warnings about the git tree based on the "acl.json" file which was set before hand. If the string is empty or "", this means there are no errors or warnings.
   
-## Metadata Attribute Explanation
-
 Example Metadata:
 
     {
@@ -45,6 +43,10 @@ Example Metadata:
     …
 	}
 
+### Metadata Attribute Explanation
+
+
+
 
 * A metadata key is hash of a commit. All commits’ hash will be entered in this metadata dictionary. The value of this key (or hash) is the commit’s metadata in the form of a dictionary.
 
@@ -76,3 +78,4 @@ The type of commit, either “merge”, “pre-branch/fork”, “commit” (for
 
 * “author\_timestamp”:
 	The time at which the code was authored in a “ISO 8601-like format”.
+
