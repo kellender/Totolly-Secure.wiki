@@ -1,7 +1,7 @@
 A "metadata.json" file should have been created outlining the information about the git tree.  
 A "violations.json" file should have been created listing all the commit hashes as keys and an associate string value as errors or warnings about the git tree based on the "acl.json" file which was set before hand. If the string is empty or "", this means there are no errors or warnings.
   
-Example Metadata:
+#### Example Metadata:
 
     {
     "612efb5ded0fc3b417a9e272c62a5d170b18695b": {
