@@ -3,5 +3,6 @@
 * [How it Works]()
 * [How To Use](https://github.com/kellender/Totolly-Secure/wiki/How-To-Use)
 * [Configuration]()
-* [Metadata]()
+* [Metadata](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
+* [Violations](https://github.com/kellender/Totolly-Secure/wiki/Violations)
 * [FAQ]()
