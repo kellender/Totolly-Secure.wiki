@@ -55,15 +55,21 @@ Has the value “True” or “False” to denote whether the commit or the merg
 “childN”:
 The child commit(s) of any given commit.	
 
+![](http://imgur.com/pgzCVt8)
+
 * “parentN”:
 	The parent commit(s) of any given commit. 
+
+![](http://imgur.com/TSyClcE)
 
 * “layer”:
 For each repository that is x number of merges away from the master repository, x becomes the value for the “layer” key. Master repository will be assigned as layer 0.
 
+![](http://imgur.com/BPgaKrY)
 * “branch”:
 Every unique repository will have a unique branch name as numbered by Totolly Secure’s algorithm.
 
+![](http://imgur.com/kkX7m6R)
 * “committer”:
 The committer of the code; could be different from the author. It’s made of the committer’s name and email.
 
