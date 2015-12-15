@@ -1,3 +1,5 @@
+ACL is in the form of a dictionary of dictionaries. Name of user will be held as the key to the outer dictionary. Write, read, and merge attributes will serve as permissions for each user.	
+
 	{
 	    "Martin Aeschlimann <martinae@microsoft.com>": {
 	        "write": {
@@ -61,8 +63,6 @@
 	}
 
 ### ACL Attribute Explanation
-
-ACL is in the form of a dictionary of dictionaries. Name of user will be held as the key to the outer dictionary. Write, read, and merge attributes will serve as permissions for each user.
 
 * "user":    Name of programmer with an email address appended
 *  "merge":   Key for dictionary of permissions for merging
