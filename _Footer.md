@@ -1,1 +1,3 @@
-Learn more about [How To Use](https://github.com/kellender/Totolly-Secure/wiki/How-To-Use).
+**A Seattle Test-Bed Production** 
+
+[Lead Developer](https://github.com/mramdass) | [Supporting Developer](https://github.com/crimsonBeard) | [Supporting Developer](https://github.com/kellender) |
