@@ -1,7 +1,5 @@
 * [Home](https://github.com/kellender/Totolly-Secure/wiki)
-* [How it Works](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
 * [How To Use](https://github.com/kellender/Totolly-Secure/wiki/How-To-Use)
 * [Metadata](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
 * [Violations](https://github.com/kellender/Totolly-Secure/wiki/Violations)
 * [Access Control List](https://github.com/kellender/Totolly-Secure/wiki/Access-Control-List-(ACL)-File-Format)
-* [FAQ]()
