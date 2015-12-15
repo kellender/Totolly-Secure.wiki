@@ -4,5 +4,5 @@
 * [How To Use](https://github.com/kellender/Totolly-Secure/wiki/How-To-Use)
 * [Metadata](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
 * [Violations](https://github.com/kellender/Totolly-Secure/wiki/Violations)
-* [ACL](https://github.com/kellender/Totolly-Secure/wiki/ACL)
+* [Access Control List](https://github.com/kellender/Totolly-Secure/wiki/Access-Control-List-(ACL)-File-Format)
 * [FAQ]()
