@@ -54,10 +54,9 @@
 }
 ```
   
-Definitions
-```
-"<hash>":	Key or Hash of commit from metadata dictionary or metadata.json file
-"<string>":	Error string displaying all the errors for that commit based on acl.json file
+##### Definitions
+* <hash>: Key or Hash of commit from metadata dictionary or metadata.json file
+* <string>: Error string displaying all the errors for that commit based on acl.json file
 ```
   
 Output Location and Naming Scheme  
