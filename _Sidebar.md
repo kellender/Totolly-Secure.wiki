@@ -1,5 +1,4 @@
 * [Home](https://github.com/kellender/Totolly-Secure/wiki)
-* [Getting Started]()
 * [How it Works](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
 * [How To Use](https://github.com/kellender/Totolly-Secure/wiki/How-To-Use)
 * [Metadata](https://github.com/kellender/Totolly-Secure/wiki/Metadata)
